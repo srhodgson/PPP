@@ -1,0 +1,1 @@
+add_executable(HelloWworld HelloWorld.cpp)
